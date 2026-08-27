@@ -1205,7 +1205,7 @@
         },
         "display": {
           "description": "The actual notes",
-          "origin": "Marc field 501, 502, 506, 507, 509, 512, 517, 520, 532 /DKABM - dc:description",
+          "origin": "Marc fields 5xx /DKABM - dc:description",
           "type": "array",
           "items": {
             "type": "string"

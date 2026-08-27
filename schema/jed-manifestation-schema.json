@@ -829,7 +829,7 @@
     },
     "notes": {
       "description": "Notes about the manifestation",
-      "origin": "Marc field 501, 502, 505, 508, 512, 520, 534, 559 / DKABM dc:description",
+      "origin": "Marc fields 5xx /DKABM - dc:description",
       "type": "array",
       "items": {
         "$ref": "common-jed-tags.json#/definitions/note"
