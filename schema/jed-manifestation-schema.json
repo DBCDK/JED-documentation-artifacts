@@ -724,11 +724,7 @@
             "properties": {
               "type": {
                 "type": "string",
-                "enum": [
-                  "NEW_TITLE",
-                  "NEW_EDITION",
-                  "NEW_PRINT"
-                ],
+                "enum": ["NEW_TITLE", "NEW_EDITION", "NEW_PRINT"],
                 "javaName": "cataloguedPublicationStatusENUM"
               },
               "searchValues": {
@@ -752,11 +748,7 @@
             "properties": {
               "type": {
                 "type": "string",
-                "enum": [
-                  "ADULT",
-                  "CHILDREN",
-                  "SCHOOL"
-                ],
+                "enum": ["ADULT", "CHILDREN", "SCHOOL"],
                 "javaName": "selectionGroupENUM"
               },
               "searchValues": {
@@ -780,11 +772,7 @@
             "properties": {
               "type": {
                 "type": "string",
-                "enum": [
-                  "LITERATURE",
-                  "MOVIE",
-                  "MULTIMEDIA"
-                ],
+                "enum": ["LITERATURE", "MOVIE", "MULTIMEDIA"],
                 "javaName": "librarianAssessmentENUM"
               },
               "searchValues": {
@@ -842,13 +830,18 @@
         "$ref": "common-jed-tags.json#/definitions/relatedPublication"
       }
     },
-    "relations": {
-      "$ref": "common-jed-tags.json#/definitions/relations"
-    },
     "objectId": {
       "description": "Identification of the which object this manifestation belongs to in Corepo",
       "origin": "Corepo object id",
       "type": "string"
+    },
+    "periodicalTitleHistory": {
+      "description": "Notes on relations to this manifestation - e.g. previous/later names or related journals",
+      "origin": "Marc fields 860-879",
+      "type": "array",
+      "items": {
+        "$ref": "common-jed-tags.json#/definitions/periodicalTitleHistory"
+      }
     },
     "periodicalType": {
       "description": "Code for type of periodical",
@@ -941,6 +934,9 @@
       "description": "The creation date of the record describing this manifestation in the format YYYYMMDD",
       "origin": "Marc 001d or Corepo admin data creationDate",
       "type": "string"
+    },
+    "relations": {
+      "$ref": "common-jed-tags.json#/definitions/relations"
     },
     "review": {
       "description": "If this manifestation is a review, then content from the review is found here, like ratings or the actual review",
