@@ -378,7 +378,7 @@
           "$ref": "common-jed-tags.json#/definitions/contentsEntryTitle"
         },
         "creators": {
-          "description": "Main authors of articles or fiction entries only, never music or sheet music",
+          "description": "DEPRECATED! Main authors of articles or fiction entries only, never music or sheet music",
           "origin": "Marc subfields 530de, 534de",
           "$ref": "common-jed-tags.json#/definitions/contentsEntryCreators"
         },
@@ -572,7 +572,7 @@
           "origin": "Marc field 250 *b (first priority) or *a / DKABM dkdcplus:version"
         },
         "contributors": {
-          "description": "Quotation of contributor statements related to the edition",
+          "description": "DEPRECATED! Quotation of contributor statements related to the edition",
           "origin": "Marc field 250cd",
           "type": "array",
           "items": {
@@ -1200,7 +1200,7 @@
           "javaName": "NoteType"
         },
         "heading": {
-          "description": "Heading before note",
+          "description": "DEPRECATED! Heading before note",
           "type": "string"
         },
         "display": {
@@ -1361,7 +1361,7 @@
       }
     },
     "relatedPublication": {
-      "description": "Notes about relations to this book/periodical/journal, - like previous names or related journals, or publications in different form",
+      "description": "DEPRECATED! Notes about relations to this book/periodical/journal, - like previous names or related journals, or publications in different form",
       "type": "object",
       "additionalProperties": false,
       "required": ["heading"],
@@ -1883,7 +1883,7 @@
     },
     "selectionCode": {
       "type": "object",
-      "description": "",
+      "description": "DEPRECATED!",
       "origin": "Marc fields 990*b",
       "additionalProperties": false,
       "properties": {
@@ -2150,7 +2150,7 @@
       }
     },
     "tableOfContents": {
-      "description": "Quotation of the manifestation's table of contents or similar content list",
+      "description": "DEPRECATED! Quotation of the manifestation's table of contents or similar content list",
       "origin": "Marc field 530 (full content) 534 (partial content) / possibly DKABM - dc:description",
       "type": "object",
       "additionalProperties": false,
@@ -2228,7 +2228,7 @@
           "origin": "Marc field 245a"
         },
         "danishLaunchTitle": {
-          "description": "The Danish launch title of the tv-series",
+          "description": "DEPRECATED! The Danish launch title of the tv-series",
           "type": "string",
           "origin": "Marc field 239t"
         },

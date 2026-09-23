@@ -336,7 +336,7 @@
       }
     },
     "cataloguedPublicationStatus": {
-      "description": "The catalogued publication status of this manifestation",
+      "description": "DEPRECATED! The catalogued publication status of this manifestation",
       "origin": "Marc field 990",
       "type": "object",
       "properties": {
@@ -678,7 +678,7 @@
       "type": "string"
     },
     "manifestationParts": {
-      "description": "Tracks on music album, sheet music content, or articles/short stories etc. in this manifestation",
+      "description": "DEPRECATED! Tracks on music album, sheet music content, or articles/short stories etc. in this manifestation",
       "origin": "Marc field 795/770 / DKABM dcterms:hasPart",
       "type": "object",
       "additionalProperties": false,
@@ -1011,12 +1011,12 @@
           "origin": "Marc field 100,110,239,245"
         },
         "creator": {
-          "description": "The creator of the manifestation that the material can be located under on the shelf",
+          "description": "DEPRECATED! The creator of the manifestation that the material can be located under on the shelf",
           "origin": "Marc field 100, 110",
           "type": "string"
         },
         "specialMaterialGroup": {
-          "description": "Code for comics, children's picture books and drama",
+          "description": "DEPRECATED! Code for comics, children's picture books and drama",
           "origin": "Marc field 038",
           "type": "object",
           "additionalProperties": false,
