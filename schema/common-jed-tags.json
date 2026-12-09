@@ -58,7 +58,7 @@
           "type": "string"
         },
         "type": {
-          "description": "The type of  url",
+          "description": "The type of url",
           "javaName": "UrlType",
           "origin": "Marc field 856 *3",
           "type": "string",
@@ -68,7 +68,8 @@
             "THUMBNAIL",
             "IMAGE",
             "TABLE_OF_CONTENTS",
-            "OTHER"
+            "OTHER",
+            "BIBLIOTEK_DK"
           ]
         }
       }
